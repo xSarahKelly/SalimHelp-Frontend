@@ -1,7 +1,8 @@
 import axios from "axios";
+import { API_BASE_URL } from "./baseUrl.js";
 
 const API = axios.create({
-    baseURL: "http://localhost:8080/api/bookings",
+    baseURL: `${API_BASE_URL}/api/bookings`,
 });
 
 export const createBooking = (data)=>API.post("",data);
